@@ -451,6 +451,9 @@ No warning. No time to react. Just gone.</p><b>Goal</b><p>Engagement and saves. 
     <h2>A brand I run completely, from idea to inbox.</h2>
     <p class="lead">My own trekking company, where I do everything: strategy, research, copy, design, video, scheduling, comment-to-DM automation, engagement and the client conversations that follow.</p>
     <img src="ig-trek.webp" alt="Trek Karakoram Instagram profile" style="width:100%;max-width:900px;border-radius:14px;margin-top:28px;display:block">
+    <h3 style="font-size:26px;margin:44px 0 6px">8 carousels I researched, wrote and designed</h3>
+    <p class="lead" style="margin:0 0 6px">10 slides each, published on Instagram, Facebook and LinkedIn. Swipe through them.</p>
+    <div id="trekCars"></div>
     <div id="carList"></div>
     <div class="tkx">
       <div class="tkbox">
@@ -502,6 +505,9 @@ No warning. No time to react. Just gone.</p><b>Goal</b><p>Engagement and saves. 
       <figure class="vtall"><video src="Event_Quiz_Reel.mp4" poster="Event_Quiz_Reel.jpg" controls playsinline preload="none"></video><figcaption><b>Event reel.</b> The 60-second cut of the same event for Facebook and Reels, Hormozi-style Urdu captions.</figcaption></figure>
     </div>
     <style>.vx{display:grid;grid-template-columns:2.2fr 1fr;gap:14px;margin-top:18px;align-items:start}.vx figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}.vx video{width:100%;display:block;background:#000}.vtall video{aspect-ratio:9/16;object-fit:cover;max-height:520px}.vx figcaption{padding:12px 14px;font-size:14px;color:var(--mute)}.vx figcaption b{color:var(--ink)}.vcardx{background:var(--ice2);border:1px solid var(--line);border-radius:18px;padding:26px}@media(max-width:760px){.vx{grid-template-columns:1fr}}</style>
+    <h3 style="font-size:24px;margin:34px 0 4px">Tehreek-e-Bedari Professionals Baltistan</h3>
+    <p class="lead" style="margin:0 0 14px">Urdu videos I script, edit and caption for a volunteer movement in Baltistan. Subtitles are burned in for sound-off viewing.</p>
+    <div class="reels" id="tehreekReels"><figure><video src="Tehreek_Jawani_Ki_Qadar.mp4" poster="Tehreek_Jawani_Ki_Qadar.jpg" controls playsinline preload="none"></video><figcaption>Jawani ki Qadar · 41 seconds</figcaption></figure><figure><video src="Tehreek_Pehli_Shikast.mp4" poster="Tehreek_Pehli_Shikast.jpg" controls playsinline preload="none"></video><figcaption>Pehli Shikast · 20 seconds</figcaption></figure></div>
     <div class="vg2">
       <div class="vcard"><h3>Viral TikTok for Pegasus BPO</h3><p>Filmed and edited by me. 310,000+ organic views and the account's best video.</p><p style="margin-top:10px"><a class="btn" href="https://www.tiktok.com/@pegasusbpo/video/7488849028629761300">Watch on TikTok</a></p></div>
       <div class="vcard"><h3>Long-form explainers</h3><p>10 trek guides of 5 to 7 minutes each, with voiceover, maps and chapters.</p><p style="margin-top:10px"><a class="btn" href="https://www.youtube.com/channel/UC-mg4R7f3dkzqGCmi2PiYqg">Watch on YouTube</a></p></div>
@@ -737,6 +743,11 @@ document.getElementById('tools').innerHTML=['Meta Business Suite','Meta Ads Mana
 const cb=document.getElementById('copyMail');
 cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ahmadalishigri721@gmail.com');cb.textContent='Copied'}catch(e){cb.textContent='Select the address to copy'}});
 }
+</script>
+<style>.tcr{margin-top:26px}.tcr h4{margin:0 0 4px;font-size:19px;color:#fff}.tcr p{margin:0 0 10px;color:#bcd7c9;font-size:14px}.tcs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.tcs img{height:380px;width:auto;border-radius:10px;flex:0 0 auto;scroll-snap-align:start;background:#12362a}@media(max-width:640px){.tcs img{height:320px}}</style>
+<script>
+(function(){const L=[['whyk2','Why is K2 called K2?','A short story from a surveyor\'s notebook in 1856.'],['q7','7 questions to ask any trekking operator','A buyer\'s checklist that builds trust before the sale.'],['kve','K2 vs Everest','Which is the harder mountain, and why.'],['baltoro','The Baltoro Glacier','The route to K2 Base Camp, explained simply.'],['pack','K2 Base Camp packing: pack this, not that','Practical and shareable. Drives the PACK keyword.'],['alt','Altitude sickness, simply','AMS, HACE and HAPE and what to do. Drives the SAFE keyword.'],['train','12-week K2 training plan','A plan people save. Drives the TRAIN keyword.'],['amir','Amir Mehdi, the Hunza Tiger','A local mountaineering story told slide by slide.']];
+document.getElementById('trekCars').innerHTML=L.map(c=>{let im='';for(let n=1;n<=10;n++){const k=String(n).padStart(2,'0');im+=`<img src="tk-${c[0]}-${k}.webp" alt="${c[1]}, slide ${n}" loading="lazy">`}return `<div class="tcr"><h4>${c[1]}</h4><p>${c[2]}</p><div class="tcs">${im}</div></div>`}).join('')})();
 </script>
 </body>
 </html>
