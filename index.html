@@ -3,14 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ahmad Ali Shigri | Social Media Manager and Comment Marketing Specialist</title>
+<title>Ahmad Ali Shigri | Social Media Manager and Launch Film Creator</title>
 <link rel="artifact-thumbnail" href="thumb.jpg">
-<meta name="description" content="Ahmad Ali Shigri. Remote social media manager who grows brands through comment marketing, community engagement, content calendars and short video. Real results for Trek Karakoram, BlockMob Labs, GoPromo clients, Tehreek-e-Bedari and EduTube.">
-<meta property="og:title" content="Ahmad Ali Shigri | Social Media Manager">
-<meta property="og:description" content="I grow brands in the comments. Real accounts, real numbers. Available for remote work.">
+<meta name="description" content="Remote social media manager who grows brands without ads through daily comment marketing, steady content and scheduling, and motion-graphic launch films. Open to remote roles and client projects.">
+<meta property="og:title" content="Ahmad Ali Shigri | Social Media Manager and Launch Film Creator">
+<meta property="og:description" content="I grow brands organically, and make the films that launch them. Available now for remote roles and projects.">
+<meta property="og:type" content="website">
 <meta property="og:image" content="https://ahmadalishigri.github.io/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ahmad Ali Shigri. I grow brands organically, and make the films that launch them.">
 <meta property="og:url" content="https://ahmadalishigri.github.io/">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a7a4a'/%3E%3Cpath d='M9 23 16 8l7 15M12 18h8' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://ahmadalishigri.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +29,7 @@ h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-he
 h2{font-size:clamp(30px,4.2vw,46px);letter-spacing:-.5px}
 h3{font-size:22px}
 p{margin:0 0 12px}a{color:inherit}
-img,video{max-width:100%;display:block}
+img,video{max-width:100%;height:auto;display:block}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 section{padding:80px 0}
 .alt{background:var(--ice2)}
@@ -45,13 +50,12 @@ nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-f
 nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
 .logo{font-family:"Space Grotesk";font-weight:700;font-size:19px;margin-right:auto;text-decoration:none;white-space:nowrap}
 .logo i{font-style:normal;color:var(--g)}
-.links{display:flex;gap:22px;font-size:14px;font-weight:600}
+.links{display:flex;gap:20px;white-space:nowrap;font-size:14px;font-weight:600}
 .links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
-@media(max-width:900px){.links{display:none}}
 
 .hero{background:var(--ice);padding:64px 0 72px}
 .hero .top{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(40px,6vw,68px);letter-spacing:-1px}
+.hero h1{font-size:clamp(36px,4.9vw,60px);letter-spacing:-1px}
 .hero h1 em{font-style:normal;color:var(--g)}
 .hero .sub{font-size:19px;color:var(--mute);max-width:54ch;margin:18px 0 26px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -82,16 +86,21 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
 .kpi span{font-size:13px;color:var(--mute)}
 .did{margin:0 0 16px;padding-left:18px;color:var(--mute)}
 .did li{margin-bottom:6px}
-.shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.shot{display:block;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
 .shot+.shot{margin-top:14px}
 .cap{font-size:13px;color:var(--mute);margin:8px 2px 0}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
 @media(max-width:900px){.case{grid-template-columns:1fr;gap:26px}}
 
 .car{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.car img{flex:0 0 46%;scroll-snap-align:start;border-radius:12px;border:1px solid var(--line)}
+.car img{flex:0 0 30%;height:auto;scroll-snap-align:start;border-radius:12px;border:1px solid var(--line)}
 .carh{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 8px;font-weight:600}
 .carh small{color:var(--mute);font-weight:500}
+.carb{display:none;gap:8px}
+.carb button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font:700 18px/1 Inter,sans-serif;cursor:pointer}
+.carb button:hover{border-color:var(--g);color:var(--g)}
+@media(hover:hover) and (min-width:761px){.carb{display:flex}.carh{align-items:center}.carh small{display:none}}
+@media(max-width:760px){.car img{flex-basis:62%}}
 
 .vids{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
 .vids.two{grid-template-columns:repeat(2,1fr)}
@@ -103,9 +112,14 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
 .dark .vid p{color:#b9d3c6}
 @media(max-width:760px){.vids{grid-template-columns:1fr 1fr}.vid.wide{grid-column:1/-1}}
 
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px;align-items:start}
-.trio .shot{margin:0}
-@media(max-width:760px){.trio{grid-template-columns:1fr 1fr}}
+.films{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+.film{grid-column:span 1}.film.big{grid-column:1/-1}
+.film video{width:100%;aspect-ratio:16/9;border-radius:18px;background:#000;box-shadow:0 30px 60px -34px rgba(0,0,0,.8)}
+.film h4{font-size:19px;margin:14px 0 4px}
+.film p{font-size:14px;color:#b9d3c6;margin:0}
+.film .who{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--g2);margin-top:14px}
+.note{font-size:14px;color:#b9d3c6;max-width:70ch;margin-top:26px;border-left:3px solid var(--g2);padding-left:14px}
+@media(max-width:760px){.films{grid-template-columns:1fr}}
 
 .igg{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
 .igg a{text-decoration:none;font-size:13px;font-weight:600}
@@ -113,7 +127,7 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
 .igg small{display:block;color:var(--mute);font-weight:500}
 @media(max-width:860px){.igg{grid-template-columns:repeat(2,1fr)}}
 
-.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
 .thumbs img{border-radius:12px}
 @media(max-width:700px){.thumbs{grid-template-columns:1fr 1fr}}
 
@@ -132,42 +146,167 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
 .contact .lead{margin:12px auto 26px}
 .contact .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 footer{padding:26px 0;text-align:center;font-size:13px;color:var(--mute)}
+
+/* video cover with play button */
+.v{position:relative;display:block}
+.v .play{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;border-radius:16px;padding:0}
+.v .play::before{content:"";position:absolute;left:20px;bottom:20px;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 10px 30px -8px rgba(0,0,0,.55);transition:transform .18s ease}
+.v .play::after{content:"";position:absolute;left:44px;bottom:40px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent var(--g)}
+.v .play:hover::before{transform:scale(1.08)}
+.vid:not(.wide) .v .play::before{left:14px;bottom:14px;width:52px;height:52px}
+.vid:not(.wide) .v .play::after{left:34px;bottom:30px;border-width:10px 0 10px 16px}
+@media(max-width:760px){.v .play::before,.vid:not(.wide) .v .play::before{left:12px;bottom:12px;width:46px;height:46px}.v .play::after,.vid:not(.wide) .v .play::after{left:29px;bottom:26px;border-width:9px 0 9px 15px}}
+.avail b{flex:none}
+h1,h2,h3{text-wrap:balance}
+@media(max-width:760px){.reels .vid:not(.wide) .v .play::before{left:8px;bottom:8px;width:40px;height:40px}.reels .vid:not(.wide) .v .play::after{left:23px;bottom:20px;border-width:8px 0 8px 13px}}
+.dark a:focus-visible,.dark button:focus-visible,.dark video:focus-visible{outline-color:var(--g2)}
+
+/* websites */
+.stage{position:relative;margin-top:34px;padding-right:16%}
+.win{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 34px 70px -40px rgba(12,42,31,.55)}
+.win::before{content:"";display:block;height:30px;background:radial-gradient(circle at 18px 15px,#c3d6cb 5px,transparent 5.5px),radial-gradient(circle at 36px 15px,#c3d6cb 5px,transparent 5.5px),radial-gradient(circle at 54px 15px,#c3d6cb 5px,transparent 5.5px),var(--ice)}
+.win img,.phone img{width:100%}
+.phone{position:absolute;right:0;bottom:-34px;width:19%;border-radius:26px;overflow:hidden;border:6px solid var(--ink);background:var(--ink);box-shadow:0 34px 60px -24px rgba(12,42,31,.6)}
+.phone img{border-radius:19px}
+.bgrid{display:grid;grid-template-columns:1.62fr 1fr;gap:22px;margin-top:70px;align-items:start}
+.bfacts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin:34px 0 26px}
+.bfacts div{border-top:2px solid var(--g);padding-top:14px}
+.bfacts h3{font-size:19px;margin-bottom:8px}
+.bfacts p{font-size:15px;color:var(--mute);margin:0}
+@media(max-width:760px){.stage{padding-right:0;margin-top:26px}.phone{position:static;width:58%;margin:22px auto 0}.bgrid{grid-template-columns:1fr;margin-top:28px}.bfacts{grid-template-columns:1fr;gap:22px}}
+
+/* method: heading beside steps */
+.how{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.how .steps{grid-template-columns:1fr;margin:0;gap:14px}
+.how .step{display:grid;grid-template-columns:44px 1fr;gap:6px 14px;align-items:baseline}
+.how .step h3{margin:0}.how .step p{grid-column:2}
+.how .row{margin-top:24px}
+@media(max-width:860px){.how{grid-template-columns:1fr;gap:28px}}
+
+/* what I do */
+.does{padding:72px 0}
+.do{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.do .card{display:flex;flex-direction:column;text-decoration:none;background:var(--ice2);border:1px solid var(--line);border-radius:18px;padding:24px;transition:border-color .18s ease}
+.do .card:hover{border-color:var(--g)}
+.do div.card .go{margin-top:0;text-decoration:none;min-height:32px}.do div.card ul{margin-bottom:auto}.do div.card .go:first-of-type{margin-top:16px}
+.do h3{margin-bottom:8px}
+.do p{color:var(--mute);font-size:15px;margin:0 0 16px}
+.do ul{list-style:none;margin:0 0 20px;padding:14px 0 0;border-top:1px solid var(--line);font-size:14px;line-height:1.5}
+.do li+li{margin-top:6px}
+.do b{color:var(--g)}
+.do .go{margin-top:auto;font-weight:700;font-size:14px;color:var(--g)}
+@media(max-width:860px){.do{grid-template-columns:1fr}}
+
+/* reels beside their intro, and the four-up Tehreek row */
+.reels{display:grid;grid-template-columns:1fr 1.5fr;gap:44px;align-items:center;margin-top:44px}
+.reels .vids{grid-template-columns:1fr 1fr;margin:0}
+.reels h3{margin-bottom:8px}
+@media(max-width:860px){.reels{grid-template-columns:1fr;gap:18px}}
+.four{display:grid;grid-template-columns:1.215fr 1.215fr 1fr;gap:18px;margin-top:26px;align-items:start}
+.four .shot+.shot{margin-top:18px}
+.dark .cap{color:#b9d3c6}
+@media(max-width:860px){.four{grid-template-columns:1fr 1fr;gap:14px}.four .pair{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-items:start}.four .pair .shot+.shot{margin-top:0}.four .pair .cap{grid-column:1/-1}}
+
+.fb{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;margin-top:34px}
+.fb h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:12px}.fb p{color:#b9d3c6;max-width:46ch}
+@media(max-width:760px){.fb{grid-template-columns:1fr;gap:20px}}
+
+/* contact paths */
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px 0 26px;text-align:left}
+.path{border:1px solid rgba(255,255,255,.2);background:var(--ink2);border-radius:20px;padding:28px;display:flex;flex-direction:column;align-items:flex-start}
+.path h3{font-size:24px;margin-bottom:10px}
+.path p{color:#b9d3c6;margin-bottom:22px}
+.path .btn{margin-top:auto}
+@media(max-width:760px){.paths{grid-template-columns:1fr}.path{padding:22px}}
+
+/* mobile menu */
+.menu{display:none;position:relative}
+.menu summary{list-style:none;cursor:pointer;font-weight:700;font-size:14px;min-height:44px;display:flex;align-items:center;padding:0 6px}
+.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:52px;width:220px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 24px 50px -20px rgba(12,42,31,.4)}
+.menu div a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600;font-size:15px;border-radius:10px}
+@media(max-width:1160px){.links{display:none}.menu{display:block}}
+@media(max-width:760px){section,.does{padding:56px 0}.hero{padding:40px 0 52px}nav .wrap{gap:10px}.hero .cta .btn{flex:1 1 auto}}
 </style>
 </head>
 <body id="top">
 
 <nav><div class="wrap"><a class="logo" href="#top">Ahmad Ali Shigri<i>.</i></a>
-<div class="links"><a href="#method">Comment marketing</a><a href="#trek">Trek Karakoram</a><a href="#blockmob">BlockMob</a><a href="#tehreek">Tehreek</a><a href="#clients">Clients</a><a href="#youtube">YouTube</a><a href="#experience">Experience</a></div>
+<div class="links"><a href="#films">Films</a><a href="#builds">Websites</a><a href="#method">Comment marketing</a><a href="#trek">Trek Karakoram</a><a href="#blockmob">BlockMob</a><a href="#tehreek">Tehreek</a><a href="#clients">Clients</a><a href="#youtube">YouTube</a><a href="#experience">Experience</a></div>
+<details class="menu"><summary>Menu</summary><div><a href="#films">Films</a><a href="#builds">Websites</a><a href="#method">Comment marketing</a><a href="#trek">Trek Karakoram</a><a href="#blockmob">BlockMob</a><a href="#tehreek">Tehreek</a><a href="#clients">Clients</a><a href="#youtube">YouTube</a><a href="#experience">Experience</a></div></details>
 <a class="btn p sm" href="#contact">Hire me</a></div></nav>
 
 <header class="hero"><div class="wrap top">
   <div>
-    <span class="avail"><b></b>Open to remote roles · UTC+5</span>
-    <h1>I grow brands <em>in the comments.</em></h1>
-    <p class="sub">Social media manager. My main skill is comment marketing: showing up every day under the right people's posts with something worth reading. Then I back it with steady content, scheduling and short video.</p>
-    <div class="cta"><a class="btn p" href="#contact">Work with me</a><a class="btn" href="#trek">See the results</a></div>
+    <span class="avail"><b></b>Available now for remote roles, UTC+5 (overlaps UAE, UK and EU hours)</span>
+    <h1>I grow brands <em>organically</em>, and make the films that launch them.</h1>
+    <p class="sub">Social media manager. I bring real followers without ads through daily comment marketing and engagement, keep your content steady and scheduled, and make motion-graphic launch films.</p>
+    <div class="cta"><a class="btn p" href="#contact">Hire me</a><a class="btn" href="#films">Watch my films</a></div>
   </div>
   <div class="me"><img src="me.webp" alt="Ahmad Ali Shigri" width="560" height="700"></div>
 </div>
 <div class="wrap"><div class="stats">
-  <div class="stat"><b>~1K</b><span>Trek Karakoram Instagram followers, grown from zero. Near 1K on LinkedIn too</span></div>
+  <div class="stat"><b>10K+</b><span>Trek Karakoram Instagram profile visits a month. LinkedIn grown from 0 to 1,000+</span></div>
   <div class="stat"><b>+141%</b><span>BlockMob Labs LinkedIn, now 4,338 followers. No ads</span></div>
   <div class="stat"><b>11.1K</b><span>TikTok followers and 347K likes for Tehreek-e-Bedari, which I lead as a volunteer</span></div>
   <div class="stat"><b>1.38M</b><span>Lifetime views on EduTube, my own YouTube channel</span></div>
 </div></div>
 </header>
 
-<section id="method"><div class="wrap">
+<section class="does" aria-labelledby="do-h"><div class="wrap">
+  <h2 id="do-h">What I do for you</h2>
+  <div class="do">
+    <a class="card" href="#method"><h3>Organic growth</h3><p>Daily comment marketing and engagement, so the right people find your brand without ads.</p>
+      <ul><li><b>10K+</b> Instagram profile visits a month, Trek Karakoram</li><li><b>0 to 1,000+</b> LinkedIn followers, Trek Karakoram</li><li><b>+141%</b> LinkedIn growth with no ads, BlockMob Labs</li></ul><span class="go">See how I do it →</span></a>
+    <a class="card" href="#clients"><h3>Content and scheduling</h3><p>Monthly content calendars, planned ahead and posted on time.</p>
+      <ul><li><b>4</b> platforms scheduled every month</li><li><b>6+</b> fintech and trading brands at GoPromo</li></ul><span class="go">See the client accounts →</span></a>
+    <div class="card"><h3>Launch films and AI-built websites</h3><p>16:9 motion-graphic films for your launch, and useful websites built with AI.</p>
+      <ul><li><b>Films</b> with script, voiceover and sound design</li><li><b>Website</b> for Trek Karakoram, with twelve free planning tools</li></ul><a class="go" href="#films">Watch the films →</a><a class="go" href="#builds">See the website →</a></div>
+  </div>
+</div></section>
+
+<section id="films" class="dark"><div class="wrap">
+  <span class="tag">Motion films</span>
+  <h2>Launch films for founders.</h2>
+  <p class="lead">Short product and brand films in the style of SaaS and fintech launch videos: motion graphics, kinetic type, sound design and a premium AI voiceover. I research the brand, write the script and direct every shot.</p>
+  <div class="films">
+    <div class="film big"><video src="films/Capstone_Brand_Film.mp4" poster="films/Capstone_Brand_Film.jpg" controls preload="none" playsinline></video><span class="who">Spec film · Capstone Technology Group · Dubai</span><h4>Brand film: "On a foundation"</h4><p>Built from the founder's own 7-step venture process and his Arabic closing line. Stone slabs, gold light, 47 seconds.</p></div>
+    <div class="film"><video src="films/Finzone_Launch_Film.mp4" poster="films/Finzone_Launch_Film.jpg" controls preload="none" playsinline></video><span class="who">Spec film · Finzone · UAE accounting software</span><h4>Launch film: from messy spreadsheets to clean books</h4><p>Invoices, VAT and Corporate Tax for UAE free zone companies. Every figure in the film adds up.</p></div>
+    <div class="film"><video src="films/Lumo_Wallet_Launch_Film.mp4" poster="films/Lumo_Wallet_Launch_Film.jpg" controls preload="none" playsinline></video><span class="who">Spec film · Lumo Wallet · crypto wallet</span><h4>Launch film: your money, your keys</h4><p>Self-custody, free sending and tokenised markets, told in 45 seconds.</p></div>
+  </div>
+  <p class="note">These are spec films: I made them on my own to pitch each founder, using only public facts about their products. They are not commissioned work. Happy to make one for your brand.</p>
+</div></section>
+
+<section id="builds" class="alt"><div class="wrap">
+  <span class="tag">Built with AI · my own company site</span>
+  <h2>Websites I build with AI.</h2>
+  <p class="lead">This is trekkarakoram.com, the site for my trekking company. I designed it, wrote it and built it myself with AI (Claude, vibe coding).</p>
+  <div class="stage">
+    <div class="win"><img src="site-hero.webp" alt="Trek Karakoram homepage: K2 with the line We plan it, you walk it" width="1280" height="809" loading="lazy"></div>
+    <div class="phone"><img src="site-mobile.webp" alt="Trek Karakoram homepage on a phone" width="585" height="1266" loading="lazy"></div>
+  </div>
+  <div class="bgrid">
+    <div><div class="win"><img src="site-k2-3d.webp" alt="Walk to K2 in 3D, standing at Concordia with K2 and Broad Peak labelled" width="1280" height="809" loading="lazy"></div><p class="cap">Walk to K2 in 3D: the real path, camp by camp. This is Concordia.</p></div>
+    <div><div class="win"><img src="site-tools.webp" alt="The free tools list on the Plan your trip page" width="866" height="1070" loading="lazy"></div><p class="cap">The free tools on the Plan your trip page.</p></div>
+  </div>
+  <div class="bfacts">
+    <div><h3>Twelve free tools</h3><p>A trip builder that gives a day by day plan with a price, a cost calculator, a K2 readiness quiz, a 12-week training plan, a packing list and visa dates.</p></div>
+    <div><h3>Answers before they ask</h3><p>Thirteen guides, a free K2 planning PDF, a map of all 28 routes, a best month chart, a trek comparison, mountain weather and a page for the family at home.</p></div>
+    <div><h3>Made to start a conversation</h3><p>WhatsApp and Ask a question buttons stay close by. An animated packing section shows what guests bring and what we carry.</p></div>
+  </div>
+  <div class="row"><a target="_blank" rel="noopener" class="btn p" href="https://trekkarakoram.com/">Visit the site</a><a target="_blank" rel="noopener" class="btn" href="https://trekkarakoram.com/plan-your-trip/">See the free tools</a></div>
+</div></section>
+
+<section id="method"><div class="wrap how"><div>
   <span class="tag">How I grow accounts</span>
   <h2>Comment marketing, done properly.</h2>
   <p class="lead">Most brands only post and wait. I go where the audience already is. Every day, for every account I run, I do the same three things.</p>
+  <div class="row"><a class="btn sm" href="#trek">Trek Karakoram results</a><a class="btn sm" href="#blockmob">BlockMob results</a></div>
+  </div>
   <div class="steps">
     <div class="step"><i>01</i><h3>Find the right posts</h3><p>Fresh posts from the exact people the brand wants: trekkers, traders, founders. Never random accounts.</p></div>
     <div class="step"><i>02</i><h3>Say something real</h3><p>30+ comments a day per brand, each written for that post. No copy paste, no pitching.</p></div>
     <div class="step"><i>03</i><h3>Turn it into a conversation</h3><p>Reply to comments and DMs fast, follow the right people back, and send leads what they asked for.</p></div>
-  </div>
-  <div class="vids two">
-    <div class="vid wide"><video src="Comment_Marketing_Explainer.mp4" poster="Comment_Marketing_Explainer.jpg" controls preload="none" playsinline></video><h4>Explainer I made: what comment marketing is</h4><p>Scripted and edited by me for EduTube.</p></div>
   </div>
 </div></section>
 
@@ -178,32 +317,34 @@ footer{padding:26px 0;text-align:center;font-size:13px;color:var(--mute)}
       <h3>Trek Karakoram</h3>
       <p class="mute">My own trekking company in Skardu. I started the accounts from nothing and grew them mainly through daily comment marketing and engagement with foreign trekkers and travel creators.</p>
       <div class="kpis">
-        <div class="kpi"><b>~1,000</b><span>Instagram followers</span></div>
-        <div class="kpi"><b>~1,000</b><span>LinkedIn followers</span></div>
-        <div class="kpi"><b>9,500</b><span>Instagram views a month</span></div>
+        <div class="kpi"><b>10K+</b><span>Instagram profile visits a month</span></div>
+        <div class="kpi"><b>8-10</b><span>new Instagram followers a day</span></div>
+        <div class="kpi"><b>0 → 1,000+</b><span>LinkedIn followers</span></div>
       </div>
       <ul class="did">
         <li>Daily comment marketing and engagement on Instagram and LinkedIn</li>
         <li>Research, write and design every carousel myself</li>
         <li>Script and edit reels and long YouTube guides</li>
         <li>8 comment-to-DM automations that send free trek guides</li>
+        <li><a href="#builds">Built the website too, with AI</a></li>
       </ul>
-      <div class="row"><a class="btn sm" href="https://www.instagram.com/trek_karakoram/">Instagram</a><a class="btn sm" href="https://trekkarakoram.com">Website</a></div>
+      <div class="row"><a target="_blank" rel="noopener" class="btn sm" href="https://www.instagram.com/trek_karakoram/">Instagram</a><a target="_blank" rel="noopener" class="btn sm" href="https://trekkarakoram.com">Website</a></div>
     </div>
     <div>
-      <a class="shot" href="https://www.instagram.com/trek_karakoram/"><img src="ig-trek.webp" alt="Trek Karakoram Instagram profile" loading="lazy"></a>
-      <div class="shot"><img src="proof-dm-automations.webp" alt="Comment-to-DM automations set up for Trek Karakoram" loading="lazy"></div>
+      <a target="_blank" rel="noopener" class="shot" href="https://www.instagram.com/trek_karakoram/"><img src="ig-trek.webp" alt="Trek Karakoram Instagram profile" width="1432" height="784" loading="lazy"></a>
+      <div class="shot"><img src="proof-dm-automations.webp" alt="Comment-to-DM automations set up for Trek Karakoram" width="1264" height="554" loading="lazy"></div>
       <p class="cap">Comment a keyword, get the guide in your DMs. All 8 live.</p>
     </div>
   </div>
-  <div class="carh">Carousel: Why is K2 called K2? <small>swipe →</small></div>
-  <div class="car" id="c1"></div>
-  <div class="carh">Carousel: K2 Base Camp packing <small>swipe →</small></div>
-  <div class="car" id="c2"></div>
+  <div class="carh">Carousel: Why is K2 called K2? <small>swipe →</small><span class="carb"><button type="button" data-c="c1" data-d="-1" aria-label="Previous slides">←</button><button type="button" data-c="c1" data-d="1" aria-label="Next slides">→</button></span></div>
+  <div class="car" id="c1" tabindex="0" role="region" aria-label="Carousel slides"></div>
+  <div class="carh">Carousel: K2 Base Camp packing <small>swipe →</small><span class="carb"><button type="button" data-c="c2" data-d="-1" aria-label="Previous slides">←</button><button type="button" data-c="c2" data-d="1" aria-label="Next slides">→</button></span></div>
+  <div class="car" id="c2" tabindex="0" role="region" aria-label="Carousel slides"></div>
+  <div class="reels"><div><h3>Reels that teach first</h3><p class="mute">Short trek guides for Instagram. I write the script, do the edit and add the captions.</p></div>
   <div class="vids">
-    <div class="vid"><video src="Gondogoro_La_Reel.mp4" poster="Gondogoro_La_Reel.jpg" controls preload="none" playsinline></video><h4>Reel: Gondogoro La</h4><p>Script, edit and captions.</p></div>
-    <div class="vid"><video src="Rakaposhi_Reel.mp4" poster="Rakaposhi_Reel.jpg" controls preload="none" playsinline></video><h4>Reel: Rakaposhi Base Camp</h4><p>Script, edit and captions.</p></div>
-  </div>
+    <div class="vid"><video src="Gondogoro_La_Reel.mp4" poster="Gondogoro_La_Reel.jpg" controls preload="none" playsinline></video><h4>Gondogoro La</h4><p>Script, edit and captions.</p></div>
+    <div class="vid"><video src="Rakaposhi_Reel.mp4" poster="Rakaposhi_Reel.jpg" controls preload="none" playsinline></video><h4>Rakaposhi Base Camp</h4><p>Script, edit and captions.</p></div>
+  </div></div>
 </div></section>
 
 <section id="blockmob"><div class="wrap">
@@ -222,20 +363,20 @@ footer{padding:26px 0;text-align:center;font-size:13px;color:var(--mute)}
         <li>Monthly content plans, captions and carousel copy</li>
         <li>Wrote the blogs on the company website, with AI inline images</li>
       </ul>
-      <a class="btn sm" href="https://www.linkedin.com/company/blockmoblabs/">LinkedIn page</a>
+      <a target="_blank" rel="noopener" class="btn sm" href="https://www.linkedin.com/company/blockmoblabs/">LinkedIn page</a>
     </div>
     <div>
-      <div class="shot"><img src="proof-blockmob-followers.webp" alt="LinkedIn follower metrics: 1,353 organic, 0 sponsored" loading="lazy"></div>
+      <div class="shot"><img src="proof-blockmob-followers.webp" alt="LinkedIn follower metrics: 1,353 organic, 0 sponsored" width="988" height="558" loading="lazy"></div>
       <p class="cap">LinkedIn analytics, 12 months: 1,353 organic new followers, 0 sponsored.</p>
-      <div class="shot" style="margin-top:14px"><img src="proof-blockmob-figma.webp" alt="Figma board with over 170 sections of BlockMob social posts" loading="lazy"></div>
+      <div class="shot" style="margin-top:14px"><img src="proof-blockmob-figma.webp" alt="Figma board with over 170 sections of BlockMob social posts" width="1100" height="452" loading="lazy"></div>
       <p class="cap">The content board: 170+ sections of posts I planned and wrote.</p>
     </div>
   </div>
 </div></section>
 
 <section id="tehreek" class="dark"><div class="wrap">
-  <span class="tag">Case study 3 · 4 years, volunteer</span>
-  <h2>Tehreek-e-Bedari Baltistan</h2>
+  <span class="tag">Case study 3 · community organisation, 4 years</span>
+  <h2><span style="white-space:nowrap">Tehreek-e-Bedari</span> Baltistan</h2>
   <p class="lead">For four years I've led social media for this community organisation across the region: video production, editing, graphics and the accounts themselves.</p>
   <div class="kpis">
     <div class="kpi"><b>11.1K</b><span>TikTok followers</span></div>
@@ -245,15 +386,10 @@ footer{padding:26px 0;text-align:center;font-size:13px;color:var(--mute)}
   </div>
   <div class="vids">
     <div class="vid wide"><video src="Tehreek_Mutla_ul_Fajr_Promo.mp4" poster="Tehreek_Mutla_ul_Fajr_Promo.jpg" controls preload="none" playsinline></video><h4>Promo film: Mutla ul Fajr workshop</h4><p>Edit, motion graphics, Urdu captions and sound design.</p></div>
-    <div class="vid"><video src="Event_Quiz_Reel.mp4" poster="Event_Quiz_Reel.jpg" controls preload="none" playsinline></video><h4>Event reel: Quiz Imamat-e-Asr 2026</h4><p>18 centres, about 300 participants. Cut from hours of raw footage.</p></div>
-    <div class="vid"><video src="Tehreek_Jawani_Ki_Qadar.mp4" poster="Tehreek_Jawani_Ki_Qadar.jpg" controls preload="none" playsinline></video><h4>Reel: Jawani ki Qadar</h4><p>Urdu captions and motion design.</p></div>
-    <div class="vid"><div class="trio" style="grid-template-columns:1fr;margin:0">
-      <div class="shot"><img src="proof-tb-tiktok.webp" alt="TikTok profile: 11.1K followers, 347.5K likes" loading="lazy"></div>
-    </div><h4>TikTok account</h4><p>11.1K followers, 347.5K likes.</p></div>
   </div>
-  <div class="trio" style="max-width:720px">
-    <div class="shot"><img src="proof-tb-facebook.webp" alt="Facebook dashboard: 75,739 impressions in 90 days" loading="lazy"></div>
-    <div class="shot"><img src="proof-tb-x.webp" alt="X profile: 1,023 followers" loading="lazy"></div>
+  <div class="fb">
+    <div class="shot"><img src="proof-tb-facebook.webp" alt="Facebook performance, last 90 days: 75,739 impressions, 15,405 three-second video views, 6,131 engagement, 561 net followers" width="600" height="486" loading="lazy"></div>
+    <div><h3>Facebook, last 90 days</h3><p>75,739 impressions and 561 net followers, straight from the page's Professional dashboard.</p><p>I handle the video production, editing, graphics and the accounts themselves.</p></div>
   </div>
 </div></section>
 
@@ -262,9 +398,9 @@ footer{padding:26px 0;text-align:center;font-size:13px;color:var(--mute)}
   <h2>Fintech and trading brands I manage.</h2>
   <p class="lead">At GoPromo I schedule the monthly content calendar on 4 platforms and run comment marketing and engagement for these brands. Their designs come from each brand's own team.</p>
   <div class="igg" id="igg"></div>
-  <div class="shot" style="margin-top:26px;max-width:860px"><img src="proof-meta-planner.webp" alt="Meta Business Suite planner with a full week of scheduled posts" loading="lazy"></div>
+  <div class="shot" style="margin-top:26px;max-width:860px"><img src="proof-meta-planner.webp" alt="Meta Business Suite planner with a full week of scheduled posts" width="1100" height="516" loading="lazy"></div>
   <p class="cap">A normal week in Meta Business Suite: every slot planned and scheduled ahead.</p>
-  <p style="margin-top:22px" class="mute">Earlier: at Pegasus BPO I launched their TikTok and filmed and edited a video that reached <a href="https://www.tiktok.com/@pegasusbpo/video/7488849028629761300">310,000+ organic views</a>.</p>
+  <p style="margin-top:22px" class="mute">Earlier: at Pegasus BPO I launched their TikTok and filmed and edited a video that reached <a target="_blank" rel="noopener" href="https://www.tiktok.com/@pegasusbpo/video/7488849028629761300">310,000+ organic views</a>.</p>
 </div></section>
 
 <section id="youtube"><div class="wrap">
@@ -278,12 +414,12 @@ footer{padding:26px 0;text-align:center;font-size:13px;color:var(--mute)}
         <div class="kpi"><b>203K</b><span>hours watched</span></div>
         <div class="kpi"><b>4.7K+</b><span>subscribers</span></div>
       </div>
-      <div class="row"><a class="btn sm" href="https://www.youtube.com/@EduTube512">EduTube</a><a class="btn sm" href="https://www.youtube.com/@wanderingsoul5">Wandering Soul (my 4K travel channel)</a></div>
+      <div class="row"><a target="_blank" rel="noopener" class="btn sm" href="https://www.youtube.com/@EduTube512">EduTube</a><a target="_blank" rel="noopener" class="btn sm" href="https://www.youtube.com/@wanderingsoul5">Wandering Soul (my 4K travel channel)</a></div>
     </div>
-    <div><div class="shot"><img src="proof-edutube-lifetime.webp" alt="YouTube Studio lifetime analytics: 1,385,987 views" loading="lazy"></div><p class="cap">YouTube Studio, lifetime.</p></div>
+    <div><div class="shot"><img src="proof-edutube-lifetime.webp" alt="YouTube Studio lifetime analytics: 1,385,987 views" width="1050" height="617" loading="lazy"></div><p class="cap">YouTube Studio, lifetime.</p></div>
   </div>
   <div class="carh" style="margin-top:34px">Thumbnails I designed</div>
-  <div class="thumbs"><img src="thumb-mgt411.webp" alt="Thumbnail: MGT411 midterm crash course" loading="lazy"><img src="thumb-mgt503.webp" alt="Thumbnail: MGT503 final crash course" loading="lazy"><img src="thumb-spiritual.webp" alt="Thumbnail: Spiritual trap exposed" loading="lazy"></div>
+  <div class="thumbs"><img src="thumb-mgt411.webp" alt="Thumbnail: MGT411 midterm crash course" width="800" height="446" loading="lazy"><img src="thumb-mgt503.webp" alt="Thumbnail: MGT503 final crash course" width="800" height="450" loading="lazy"></div>
 </div></section>
 
 <section id="experience" class="alt"><div class="wrap">
@@ -292,39 +428,46 @@ footer{padding:26px 0;text-align:center;font-size:13px;color:var(--mute)}
   <div class="ex">
     <ol class="tl">
       <li><div class="d">Jan 2026 – now · remote</div><h4>Social Media Growth Manager · GoPromo</h4><p>Scheduling, comment marketing and engagement for 6+ fintech and trading brands.</p></li>
-      <li><div class="d">Nov 2025 – now</div><h4>Founder · Trek Karakoram</h4><p>Built every account from zero. Content, design, video, engagement and client chats.</p></li>
+      <li><div class="d">Nov 2025 – now</div><h4>Founder · Trek Karakoram</h4><p>Built every account from zero, and built the website with AI. Content, design, video, engagement and client chats.</p></li>
       <li><div class="d">2022 – now · volunteer</div><h4>Head of Social Media and Video · Tehreek-e-Bedari Baltistan</h4><p>Video production, editing, graphics and regional social media.</p></li>
-      <li><div class="d">May 2025 – 2026</div><h4>Social Media Executive · BlockMob Labs</h4><p>Content, blogs and comment marketing. LinkedIn +141% with no ads.</p></li>
+      <li><div class="d">May 2025 – Oct 2026</div><h4>Social Media Executive · BlockMob Labs</h4><p>Content, blogs and comment marketing. LinkedIn +141% with no ads.</p></li>
       <li><div class="d">Mar – May 2025</div><h4>Social Media Intern · Pegasus BPO</h4><p>Launched TikTok. Top video 310K+ views.</p></li>
       <li><div class="d">2023 – now</div><h4>Creator · EduTube</h4><p>1.38M views. Scripts, editing, thumbnails, SEO.</p></li>
     </ol>
     <div>
       <h3>Skills</h3>
-      <div class="chips"><span>Comment marketing</span><span>Community engagement</span><span>Content calendars</span><span>Scheduling</span><span>Copywriting</span><span>Carousels</span><span>Short-form video</span><span>Video editing</span><span>YouTube SEO</span><span>Thumbnails</span><span>DM automation</span><span>Meta Business Suite</span><span>CapCut</span><span>Canva</span><span>Figma</span></div>
+      <div class="chips"><span>Comment marketing</span><span>Community engagement</span><span>Content calendars</span><span>Scheduling</span><span>Copywriting</span><span>Carousels</span><span>Short-form video</span><span>Launch films</span><span>Motion graphics</span><span>AI video</span><span>AI voiceover</span><span>AI-built websites</span><span>Video editing</span><span>YouTube SEO</span><span>Thumbnails</span><span>Marketing automation (comment-to-DM)</span><span>Meta Business Suite</span><span>CapCut</span><span>Canva</span><span>Figma</span><span>Claude</span><span>ElevenLabs</span><span>Remotion</span></div>
       <h3>Certificates</h3>
       <p class="mute" style="margin:10px 0">4 Meta marketing certificates and Blockchain Explained from the University of Michigan.</p>
-      <a class="shot" href="https://coursera.org/verify/7L1ZL0TSCG0B"><img src="cert-meta-smm.webp" alt="Meta certificate: Introduction to Social Media Marketing" loading="lazy"></a>
+      <a target="_blank" rel="noopener" class="shot" href="https://coursera.org/verify/7L1ZL0TSCG0B"><img src="cert-meta-smm.webp" alt="Meta certificate: Introduction to Social Media Marketing" width="900" height="695" loading="lazy"></a>
       <p class="cap">Verify on Coursera. Languages: English, Urdu, Balti.</p>
     </div>
   </div>
 </div></section>
 
 <section id="contact" class="dark contact"><div class="wrap">
-  <h2>Let's grow your accounts.</h2>
-  <p class="lead">Open to remote full-time, part-time and freelance roles in social media, community, content and video. I reply within a day.</p>
+  <h2>Hire me or start a project.</h2>
+  <p class="lead">Pick the one that fits and send me a few lines. I reply within a day.</p>
+  <div class="paths">
+    <div class="path"><h3>Full-time or <span style="white-space:nowrap">part-time</span> remote role</h3><p>Social media manager, community manager, or content and video. Tell me the role, the team and your time zone.</p><a class="btn p" href="mailto:ahmadalishigri720@gmail.com?subject=Remote%20role%20for%20Ahmad">Email me about a role</a></div>
+    <div class="path"><h3>Project: growth retainer or launch film</h3><p>Monthly organic growth for your accounts, or a one-off film for your launch. Tell me what you sell and who you want to reach.</p><a class="btn p" href="mailto:ahmadalishigri720@gmail.com?subject=Project%20for%20Ahmad">Email me about a project</a></div>
+  </div>
   <div class="cta">
-    <a class="btn p" href="mailto:ahmadalishigri721@gmail.com">ahmadalishigri721@gmail.com</a>
-    <a class="btn w" href="https://www.linkedin.com/in/ahmad-ali-shigri-7b64aa30b/">LinkedIn</a>
-    <a class="btn w" href="https://wa.me/923700260933">WhatsApp</a>
+    <a class="btn w" href="mailto:ahmadalishigri720@gmail.com">ahmadalishigri720@gmail.com</a>
+    <a target="_blank" rel="noopener" class="btn w" href="https://www.linkedin.com/in/ahmad-ali-shigri-7b64aa30b/">LinkedIn</a>
+    <a target="_blank" rel="noopener" class="btn w" href="https://wa.me/923700260933">WhatsApp</a>
   </div>
 </div></section>
 <footer>Ahmad Ali Shigri · Skardu, Pakistan · Remote worldwide</footer>
 
 <script>
-function fill(id,key){let h='';for(let n=1;n<=10;n++){const k=String(n).padStart(2,'0');h+=`<img src="tk-${key}-${k}.webp" alt="Slide ${n}" loading="lazy">`}document.getElementById(id).innerHTML=h}
+function fill(id,key){let h='';for(let n=1;n<=10;n++){const k=String(n).padStart(2,'0');h+=`<img src="tk-${key}-${k}.webp" alt="Slide ${n}" width="720" height="900" loading="lazy">`}document.getElementById(id).innerHTML=h}
 fill('c1','whyk2');fill('c2','pack');
 const igs=[['gopromo','GoPromo','20.7K followers','https://www.instagram.com/gopromoo_/'],['stt','Social Trader Tools','3.7K followers','https://www.instagram.com/socialtradertools/'],['marketsync','MarketSync','Highlights I built','https://www.instagram.com/marketsync.ai/'],['tradepush','TradePush','Weekly calendars','https://www.instagram.com/tradepushapp/'],['protrader','ProTrader','Daily engagement','https://www.instagram.com/weareprotrader/']];
-document.getElementById('igg').innerHTML=igs.map(i=>`<a href="${i[3]}"><img src="ig-${i[0]}.webp" alt="${i[1]} Instagram profile" loading="lazy">${i[1]}<small>${i[2]}</small></a>`).join('');
+document.getElementById('igg').innerHTML=igs.map(i=>`<a href="${i[3]}" target="_blank" rel="noopener"><img src="ig-${i[0]}.webp" alt="${i[1]} Instagram profile" width="1219" height="666" loading="lazy">${i[1]}<small>${i[2]}</small></a>`).join('');
+document.querySelectorAll('.carb button').forEach(b=>b.onclick=()=>{const c=document.getElementById(b.dataset.c);c.scrollBy({left:b.dataset.d*c.clientWidth*.9,behavior:'smooth'})});
+document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+document.querySelectorAll('video').forEach(v=>{const w=document.createElement('span'),b=document.createElement('button'),h=v.closest('.film,.vid').querySelector('h4');w.className='v';b.className='play';b.type='button';b.setAttribute('aria-label','Play video: '+h.textContent);v.before(w);w.append(v,b);v.controls=false;const show=()=>{v.controls=true;b.remove()};b.onclick=()=>{show();v.play().catch(()=>{});v.focus()};v.addEventListener('play',show,{once:true})});
 document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()})));
 </script>
 </body>
